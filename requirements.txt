@@ -1,0 +1,6 @@
+google-genai
+numpy
+scikit-learn
+streamlit
+pandas
+ollama

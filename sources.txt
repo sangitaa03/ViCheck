@@ -1,0 +1,11 @@
+Primary Source Document: The Central Motor Vehicles Rules, 1989 (CMVR 1989)
+Notification: G.S.R. 590(E), dated 2nd June, 1989 (came into force on 1st July, 1989)
+Parent Act: The Motor Vehicles Act, 1988 (Act No. 59 of 1988)
+Issuing Authority: Ministry of Road Transport and Highways (MoRTH), Government of India
+Local Knowledge Base File: knowledge.txt (curated extract covering Rules 1–137 from CMVR_1989.pdf)
+
+Official Government Portals:
+- Ministry of Road Transport and Highways (MoRTH): https://morth.nic.in
+- Parivahan Sewa (Driving Licences, Registration & Permits): https://parivahan.gov.in
+- India Code (Motor Vehicles Act, 1988 PDF): https://www.indiacode.nic.in/bitstream/123456789/9460/1/a1988-59.pdf
+- India Code Portal: https://www.indiacode.nic.in
